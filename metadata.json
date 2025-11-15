@@ -1,0 +1,5 @@
+{
+  "name": "AI Prompt Expander",
+  "description": "An intelligent tool to automatically expand short user requests into structured, detailed, and effective prompts for AI models, inspired by advanced prompt engineering techniques.",
+  "requestFramePermissions": []
+}
